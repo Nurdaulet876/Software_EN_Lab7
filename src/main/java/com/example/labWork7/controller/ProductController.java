@@ -12,30 +12,30 @@ import java.util.List;
 @RequiredArgsConstructor
 public class ProductController {
 
-    private final ProductService productService;
+    private final ProductService service;
 
     @PostMapping
     public ProductDTO create(@RequestBody ProductDTO dto) {
-        return productService.create(dto);
+        return service.create(dto);
     }
 
     @GetMapping
     public List<ProductDTO> getAll() {
-        return productService.getAll();
+        return service.getAll();
     }
 
     @GetMapping("/{id}")
     public ProductDTO getById(@PathVariable Long id) {
-        return productService.getById(id);
+        return service.getById(id);
     }
 
     @PutMapping("/{id}")
     public ProductDTO update(@PathVariable Long id, @RequestBody ProductDTO dto) {
-        return productService.update(id, dto);
+        return service.update(id, dto);
     }
 
     @DeleteMapping("/{id}")
     public void delete(@PathVariable Long id) {
-        productService.delete(id);
+        service.delete(id);
     }
 }
