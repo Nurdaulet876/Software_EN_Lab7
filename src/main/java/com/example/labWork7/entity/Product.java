@@ -2,8 +2,6 @@ package com.example.labWork7.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-
 import java.util.Set;
 
 @Entity
